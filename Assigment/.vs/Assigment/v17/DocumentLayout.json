@@ -1,0 +1,504 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\controllers\\ridscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:controllers\\ridscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\vehicletype_repo\\repo_vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:vehicletype_repo\\repo_vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\user_repo\\repo_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:user_repo\\repo_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\ride_repo\\iride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:ride_repo\\iride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\ride_repo\\repo_ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:ride_repo\\repo_ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\views\\rids\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:views\\rids\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\models\\ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:models\\ride.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\models\\vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:models\\vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\driver_repo\\repo_driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:driver_repo\\repo_driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\driver_repo\\idriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:driver_repo\\idriver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\views\\driver\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:views\\driver\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\user_repo\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:user_repo\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\models\\drivervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:models\\drivervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\models\\vehiclevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:models\\vehiclevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\vehicletype_repo\\ivehicletye.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:vehicletype_repo\\ivehicletye.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Migrations\\20260426064742_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260426064742_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|c:\\users\\ahmed.abdullah\\source\\repos\\assigment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FDA225B9-D878-430A-A7C2-7B27E72EF0D5}|Assigment.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 245,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T07:06:20.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "Views\\User\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T10:42:36.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\User\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\User\\Delete.cshtml",
+              "RelativeToolTip": "Views\\User\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T10:42:08.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\Rids\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Rids\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\Rids\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Rids\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T09:47:44.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RidsController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\RidsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RidsController.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\RidsController.cs",
+              "RelativeToolTip": "Controllers\\RidsController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowEsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T07:53:15.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRide.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Ride_repo\\IRide.cs",
+              "RelativeDocumentMoniker": "Ride_repo\\IRide.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Ride_repo\\IRide.cs",
+              "RelativeToolTip": "Ride_repo\\IRide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T07:00:46.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "repo_Ride.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Ride_repo\\repo_Ride.cs",
+              "RelativeDocumentMoniker": "Ride_repo\\repo_Ride.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Ride_repo\\repo_Ride.cs",
+              "RelativeToolTip": "Ride_repo\\repo_Ride.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T07:01:23.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Ride.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\Ride.cs",
+              "RelativeDocumentMoniker": "Models\\Ride.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\Ride.cs",
+              "RelativeToolTip": "Models\\Ride.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:29:49.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "repo_user.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\User_repo\\repo_user.cs",
+              "RelativeDocumentMoniker": "User_repo\\repo_user.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\User_repo\\repo_user.cs",
+              "RelativeToolTip": "User_repo\\repo_user.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:51:29.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "repo_vehicletype.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\VehicleType_repo\\repo_vehicletype.cs",
+              "RelativeDocumentMoniker": "VehicleType_repo\\repo_vehicletype.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\VehicleType_repo\\repo_vehicletype.cs",
+              "RelativeToolTip": "VehicleType_repo\\repo_vehicletype.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBgAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:58:17.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Views\\User\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T08:32:45.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T08:43:50.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:24:22.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T09:12:49.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VehicleType.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\VehicleType.cs",
+              "RelativeDocumentMoniker": "Models\\VehicleType.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\VehicleType.cs",
+              "RelativeToolTip": "Models\\VehicleType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:28:01.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VehicleController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\VehicleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VehicleController.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\VehicleController.cs",
+              "RelativeToolTip": "Controllers\\VehicleController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAkwDcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T07:29:46.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DriverController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\DriverController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DriverController.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Controllers\\DriverController.cs",
+              "RelativeToolTip": "Controllers\\DriverController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T08:25:28.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\Driver.cs",
+              "RelativeDocumentMoniker": "Models\\Driver.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\Driver.cs",
+              "RelativeToolTip": "Models\\Driver.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:25:42.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "repo_driver.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Driver_repo\\repo_driver.cs",
+              "RelativeDocumentMoniker": "Driver_repo\\repo_driver.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Driver_repo\\repo_driver.cs",
+              "RelativeToolTip": "Driver_repo\\repo_driver.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:54:43.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppdbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\AppdbContext.cs",
+              "RelativeDocumentMoniker": "Models\\AppdbContext.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\AppdbContext.cs",
+              "RelativeToolTip": "Models\\AppdbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAACgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:42:14.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IDriver.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Driver_repo\\IDriver.cs",
+              "RelativeDocumentMoniker": "Driver_repo\\IDriver.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Driver_repo\\IDriver.cs",
+              "RelativeToolTip": "Driver_repo\\IDriver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:53:45.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\Driver\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Driver\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Views\\Driver\\Index.cshtml",
+              "RelativeToolTip": "Views\\Driver\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T07:33:34.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DriverVM.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\DriverVM.cs",
+              "RelativeDocumentMoniker": "Models\\DriverVM.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\DriverVM.cs",
+              "RelativeToolTip": "Models\\DriverVM.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T07:03:54.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "VehicleVM.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\VehicleVM.cs",
+              "RelativeDocumentMoniker": "Models\\VehicleVM.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Models\\VehicleVM.cs",
+              "RelativeToolTip": "Models\\VehicleVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T07:04:25.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUser.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\User_repo\\IUser.cs",
+              "RelativeDocumentMoniker": "User_repo\\IUser.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\User_repo\\IUser.cs",
+              "RelativeToolTip": "User_repo\\IUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:49:35.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IVehicleTye.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\VehicleType_repo\\IVehicleTye.cs",
+              "RelativeDocumentMoniker": "VehicleType_repo\\IVehicleTye.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\VehicleType_repo\\IVehicleTye.cs",
+              "RelativeToolTip": "VehicleType_repo\\IVehicleTye.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:57:20.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260426064742_init.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Migrations\\20260426064742_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260426064742_init.cs",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\Migrations\\20260426064742_init.cs",
+              "RelativeToolTip": "Migrations\\20260426064742_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T06:47:42.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ahmed.abdullah\\source\\repos\\Assigment\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-26T06:46:03.069Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
